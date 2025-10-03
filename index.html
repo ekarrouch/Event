@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global Events Summit 2024 - Where Ideas Converge</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-calendar-alt me-2"></i>EventSummit
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#events">Event Types</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#schedule">Schedule</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#speakers">Speakers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#register">Register</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+                <a href="#register" class="btn btn-primary ms-3">Register Now</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h1 class="display-4 fw-bold mb-4">Global Events Summit 2024</h1>
+                    <p class="lead mb-4">Where Ideas Converge: A Multi-Event Experience</p>
+                    <p class="mb-5">Join us for an unforgettable experience featuring sports, business, social, musical, and outdoor events all in one place. Network, learn, and celebrate with industry leaders and enthusiasts.</p>
+                    
+                    <div class="mb-5">
+                        <p><i class="fas fa-calendar-day me-2"></i> October 15-17, 2024</p>
+                        <p><i class="fas fa-map-marker-alt me-2"></i> Convention Center, New York City</p>
+                    </div>
+                    
+                    <!-- Countdown Timer -->
+                    <div class="d-flex justify-content-center mb-5" id="countdown">
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="days">00</span>
+                            <span class="countdown-label">Days</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="hours">00</span>
+                            <span class="countdown-label">Hours</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="minutes">00</span>
+                            <span class="countdown-label">Minutes</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-number" id="seconds">00</span>
+                            <span class="countdown-label">Seconds</span>
+                        </div>
+                    </div>
+                    
+                    <a href="#register" class="btn btn-light btn-lg me-3">Register Now</a>
+                    <a href="#about" class="btn btn-outline-light btn-lg">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-5" id="about">
+        <div class="container">
+            <h2 class="section-title">About The Summit</h2>
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 fade-in">
+                    <p class="lead">The Global Events Summit is the premier gathering for event professionals, enthusiasts, and industry leaders from around the world.</p>
+                    <p>This year, we're expanding our horizons to include a diverse range of event types, creating a unique multi-experience platform where attendees can explore different facets of event management and participation.</p>
+                    <p>From high-energy sports competitions to insightful business conferences, from vibrant social gatherings to mesmerizing musical performances, and from challenging outdoor adventures to innovative indoor exhibitions - we have it all!</p>
+                    <div class="mt-4">
+                        <a href="#events" class="btn btn-primary me-2">Explore Events</a>
+                        <a href="#schedule" class="btn btn-outline-primary">View Schedule</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 fade-in">
+                    <div class="row">
+                        <div class="col-6 mb-3">
+                            <div class="card border-0 bg-light h-100">
+                                <div class="card-body text-center p-4">
+                                    <h3 class="text-primary">50+</h3>
+                                    <p>Events & Activities</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6 mb-3">
+                            <div class="card border-0 bg-light h-100">
+                                <div class="card-body text-center p-4">
+                                    <h3 class="text-primary">100+</h3>
+                                    <p>Industry Speakers</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card border-0 bg-light h-100">
+                                <div class="card-body text-center p-4">
+                                    <h3 class="text-primary">5,000+</h3>
+                                    <p>Expected Attendees</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="card border-0 bg-light h-100">
+                                <div class="card-body text-center p-4">
+                                    <h3 class="text-primary">3</h3>
+                                    <p>Days of Content</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Types Section -->
+    <section class="py-5 bg-light" id="events">
+        <div class="container">
+            <h2 class="section-title">Event Categories</h2>
+            <div class="row">
+                <!-- Sports Events -->
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="card event-type-card sports-event h-100">
+                        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="event-type-img card-img-top" alt="Sports Events">
+                        <div class="card-body text-center p-4">
+                            <div class="event-type-icon">
+                                <i class="fas fa-running"></i>
+                            </div>
+                            <h4>Sports Events</h4>
+                            <p>Competitive tournaments, fitness challenges, and athletic demonstrations for sports enthusiasts of all levels.</p>
+                            <span class="badge bg-success">5 Activities</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Business Events -->
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="card event-type-card business-event h-100">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="event-type-img card-img-top" alt="Business Events">
+                        <div class="card-body text-center p-4">
+                            <div class="event-type-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h4>Business Events</h4>
+                            <p>Conferences, workshops, and networking sessions with industry leaders and innovators.</p>
+                            <span class="badge bg-primary">8 Activities</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Social Events -->
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="card event-type-card social-event h-100">
+                        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="event-type-img card-img-top" alt="Social Events">
+                        <div class="card-body text-center p-4">
+                            <div class="event-type-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h4>Social Events</h4>
+                            <p>Networking mixers, parties, and community gatherings to connect with like-minded individuals.</p>
+                            <span class="badge bg-danger">4 Activities</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Musical Events -->
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="card event-type-card music-event h-100">
+                        <img src="https://images.unsplash.com/photo-1501281668745-f7f57925c3b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="event-type-img card-img-top" alt="Musical Events">
+                        <div class="card-body text-center p-4">
+                            <div class="event-type-icon">
+                                <i class="fas fa-music"></i>
+                            </div>
+                            <h4>Musical Events</h4>
+                            <p>Live performances, concerts, and music workshops featuring talented artists from various genres.</p>
+                            <span class="badge bg-danger">6 Activities</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Outdoor Events -->
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="card event-type-card outdoor-event h-100">
+                        <img src="https://images.unsplash.com/photo-1527668752968-14dc70a27c95?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="event-type-img card-img-top" alt="Outdoor Events">
+                        <div class="card-body text-center p-4">
+                            <div class="event-type-icon">
+                                <i class="fas fa-tree"></i>
+                            </div>
+                            <h4>Outdoor Events</h4>
+                            <p>Adventure activities, team challenges, and nature experiences in our dedicated outdoor spaces.</p>
+                            <span class="badge bg-warning text-dark">7 Activities</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Indoor Events -->
+                <div class="col-lg-4 col-md-6 fade-in">
+                    <div class="card event-type-card indoor-event h-100">
+                        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="event-type-img card-img-top" alt="Indoor Events">
+                        <div class="card-body text-center p-4">
+                            <div class="event-type-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <h4>Indoor Events</h4>
+                            <p>Exhibitions, workshops, and interactive experiences in our state-of-the-art indoor facilities.</p>
+                            <span class="badge bg-info">9 Activities</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section class="py-5" id="schedule">
+        <div class="container">
+            <h2 class="section-title">Event Schedule</h2>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <ul class="nav nav-pills mb-4 justify-content-center" id="scheduleTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="day1-tab" data-bs-toggle="pill" data-bs-target="#day1" type="button" role="tab">Day 1</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="day2-tab" data-bs-toggle="pill" data-bs-target="#day2" type="button" role="tab">Day 2</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="day3-tab" data-bs-toggle="pill" data-bs-target="#day3" type="button" role="tab">Day 3</button>
+                        </li>
+                    </ul>
+                    
+                    <div class="tab-content" id="scheduleTabsContent">
+                        <!-- Day 1 Schedule -->
+                        <div class="tab-pane fade show active" id="day1" role="tabpanel">
+                            <div class="schedule-item fade-in">
+                                <span class="schedule-time">9:00 AM - 10:30 AM</span>
+                                <h4>Opening Keynote: The Future of Events</h4>
+                                <p><strong>Location:</strong> Main Auditorium</p>
+                                <p>Join our keynote speaker as they explore emerging trends and technologies shaping the future of events across all industries.</p>
+                                <span class="badge bg-primary">Business</span>
+                            </div>
+                            
+                            <div class="schedule-item fade-in">
+                                <span class="schedule-time">11:00 AM - 12:30 PM</span>
+                                <h4>Sports Leadership Panel</h4>
+                                <p><strong>Location:</strong> Sports Arena</p>
+                                <p>Professional athletes and sports managers discuss leadership, teamwork, and performance in competitive environments.</p>
+                                <span class="badge bg-success">Sports</span>
+                            </div>
+                            
+                            <div class="schedule-item fade-in">
+                                <span class="schedule-time">2:00 PM - 3:30 PM</span>
+                                <h4>Live Music Performance</h4>
+                                <p><strong>Location:</strong> Outdoor Amphitheater</p>
+                                <p>Enjoy an energetic performance by emerging artists showcasing different musical genres and styles.</p>
+                                <span class="badge bg-purple">Music</span>
+                            </div>
+                            
+                            <div class="schedule-item fade-in">
+                                <span class="schedule-time">4:00 PM - 5:30 PM</span>
+                                <h4>Networking Mixer</h4>
+                                <p><strong>Location:</strong> Grand Hall</p>
+                                <p>Connect with fellow attendees, speakers, and sponsors in a relaxed social setting with refreshments.</p>
+                                <span class="badge bg-danger">Social</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Day 2 Schedule -->
+                        <div class="tab-pane fade" id="day2" role="tabpanel">
+                            <div class="schedule-item fade-in">
+                                <span class="schedule-time">9:00 AM - 10:30 AM</span>
+                                <h4>Business Innovation Workshop</h4>
+                                <p><strong>Location:</strong> Conference Room A</p>
+                                <p>Hands-on session exploring innovative approaches to event planning and management in the digital age.</p>
+                                <span class="badge bg-primary">Business</span>
+                            </div>
+                            
+                            <div class="schedule-item fade-in">
+                                <span class="schedule-time">11:00 AM - 1:00 PM</span>
+                                <h4>Outdoor Team Challenge</h4>
+                                <p><strong>Location:</strong> Adventure Zone</p>
+                                <p>Participate in team-building activities and challenges designed to foster collaboration and problem-solving.</p>
+                                <span class="badge bg-warning text-dark">Outdoor</span>
+                            </div>
+                            
+                            <div class="schedule-item fade-in">
+                                <span class="schedule-time">2:30 PM - 4:00 PM</span>
+                                <h4>Indoor Exhibition Tour</h4>
+                                <p><strong>Location:</strong> Exhibition Hall</p>
+                                <p>Explore cutting-edge technologies and solutions for event management and production.</p>
+                                <span class="badge bg-info">Indoor</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Day 3 Schedule -->
+                        <div class="tab-pane fade" id="day3" role="tabpanel">
+                            <div class="schedule-item fade-in">
+                                <span class="schedule-time">9:30 AM - 11:00 AM</span>
+                                <h4>Sports & Wellness Session</h4>
+                                <p><strong>Location:</strong> Wellness Pavilion</p>
+                                <p>Learn about the connection between physical activity, mental health, and professional performance.</p>
+                                <span class="badge bg-success">Sports</span>
+                            </div>
+                            
+                            <div class="schedule-item fade-in">
+                                <span class="schedule-time">11:30 AM - 1:00 PM</span>
+                                <h4>Music Production Masterclass</h4>
+                                <p><strong>Location:</strong> Music Studio</p>
+                                <p>Industry professionals share insights on music production, sound engineering, and live performance techniques.</p>
+                                <span class="badge bg-purple">Music</span>
+                            </div>
+                            
+                            <div class="schedule-item fade-in">
+                                <span class="schedule-time">2:00 PM - 3:30 PM</span>
+                                <h4>Closing Ceremony & Awards</h4>
+                                <p><strong>Location:</strong> Main Auditorium</p>
+                                <p>Celebrate the conclusion of the summit with recognition of outstanding contributions and achievements.</p>
+                                <span class="badge bg-primary">Business</span>
+                                <span class="badge bg-danger">Social</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speakers Section -->
+    <section class="py-5 bg-light" id="speakers">
+        <div class="container">
+            <h2 class="section-title">Featured Speakers</h2>
+            <div class="row">
+                <!-- Speaker 1 -->
+                <div class="col-lg-3 col-md-6 fade-in">
+                    <div class="card speaker-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="speaker-img w-100" alt="Alex Johnson">
+                            <div class="speaker-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fas fa-globe"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body text-center p-3">
+                            <h5 class="mb-1">Alex Johnson</h5>
+                            <p class="text-muted mb-2">CEO, EventPro Solutions</p>
+                            <p class="small">Leading innovator in event technology with 15+ years of industry experience.</p>
+                            <span class="badge bg-primary">Business Events</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Speaker 2 -->
+                <div class="col-lg-3 col-md-6 fade-in">
+                    <div class="card speaker-card">
+                        <div class="position-relative">
+                            <img src="https://fafw-s3.s3.ca-central-1.amazonaws.com/wp-content/uploads/2023/12/Sarah-Chen.jpg" class="speaker-img w-100" alt="Sarah Chen">
+                            <div class="speaker-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fas fa-globe"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body text-center p-3">
+                            <h5 class="mb-1">Sarah Chen</h5>
+                            <p class="text-muted mb-2">Sports Psychologist</p>
+                            <p class="small">Expert in performance psychology and mental training for elite athletes.</p>
+                            <span class="badge bg-success">Sports Events</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Speaker 3 -->
+                <div class="col-lg-3 col-md-6 fade-in">
+                    <div class="card speaker-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="speaker-img w-100" alt="Marcus Rodriguez">
+                            <div class="speaker-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fas fa-globe"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body text-center p-3">
+                            <h5 class="mb-1">Marcus Rodriguez</h5>
+                            <p class="text-muted mb-2">Music Producer</p>
+                            <p class="small">Grammy-winning producer known for innovative sound design and live performances.</p>
+                            <span class="badge bg-danger">Music Events</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Speaker 4 -->
+                <div class="col-lg-3 col-md-6 fade-in">
+                    <div class="card speaker-card">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="speaker-img w-100" alt="Jessica Williams">
+                            <div class="speaker-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="#"><i class="fas fa-globe"></i></a>
+                            </div>
+                        </div>
+                        <div class="card-body text-center p-3">
+                            <h5 class="mb-1">Jessica Williams</h5>
+                            <p class="text-muted mb-2">Outdoor Adventure Guide</p>
+                            <p class="small">Experienced guide specializing in team-building through outdoor challenges.</p>
+                            <span class="badge bg-warning text-dark">Outdoor Events</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section class="py-5" id="register">
+        <div class="container">
+            <h2 class="section-title">Register Now</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="registration-form fade-in">
+                        <form id="registrationForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="firstName" class="form-label">First Name</label>
+                                    <input type="text" class="form-control" id="firstName" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="lastName" class="form-label">Last Name</label>
+                                    <input type="text" class="form-control" id="lastName" required>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="phone">
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="company" class="form-label">Company/Organization</label>
+                                    <input type="text" class="form-control" id="company">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="jobTitle" class="form-label">Job Title</label>
+                                    <input type="text" class="form-control" id="jobTitle">
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Event Types Interested In</label>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="sportsCheck">
+                                    <label class="form-check-label" for="sportsCheck">Sports Events</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="businessCheck">
+                                    <label class="form-check-label" for="businessCheck">Business Events</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="socialCheck">
+                                    <label class="form-check-label" for="socialCheck">Social Events</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="musicCheck">
+                                    <label class="form-check-label" for="musicCheck">Musical Events</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="outdoorCheck">
+                                    <label class="form-check-label" for="outdoorCheck">Outdoor Events</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="indoorCheck">
+                                    <label class="form-check-label" for="indoorCheck">Indoor Events</label>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="ticketType" class="form-label">Ticket Type</label>
+                                <select class="form-select" id="ticketType" required>
+                                    <option value="" selected disabled>Select Ticket Type</option>
+                                    <option value="standard">Standard Pass - $299</option>
+                                    <option value="vip">VIP Pass - $499</option>
+                                    <option value="platinum">Platinum Pass - $799</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="specialRequests" class="form-label">Special Requests or Accessibility Needs</label>
+                                <textarea class="form-control" id="specialRequests" rows="3"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Complete Registration</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-5 bg-light" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="row">
+                <div class="col-md-8 mx-auto fade-in">
+                    <div class="row">
+                        <div class="col-md-4 text-center mb-4">
+                            <div class="event-type-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <h5>Address</h5>
+                            <p>123 tahrir street<br>Cairo, Postal code 18555</p>
+                        </div>
+                        <div class="col-md-4 text-center mb-4">
+                            <div class="event-type-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <h5>Phone</h5>
+                            <p>+1 (020) 123-4567<br>+1 (020) 987-6543</p>
+                        </div>
+                        <div class="col-md-4 text-center mb-4">
+                            <div class="event-type-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <h5>Email</h5>
+                            <p>info@globaleventsummit.com<br>registration@globaleventsummit.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h4 class="mb-3">Global Events Summit</h4>
+                    <p class="mb-3">Creating unforgettable experiences across all event types. Join us in shaping the future of events.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5 class="mb-3">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#home" class="text-white text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="#about" class="text-white text-decoration-none">About</a></li>
+                        <li class="mb-2"><a href="#events" class="text-white text-decoration-none">Events</a></li>
+                        <li class="mb-2"><a href="#schedule" class="text-white text-decoration-none">Schedule</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-3">Support</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">FAQs</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Terms & Conditions</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="#contact" class="text-white text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5 class="mb-3">Newsletter</h5>
+                    <p class="mb-3">Subscribe for updates and event announcements.</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Your email">
+                        <button class="btn btn-primary" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2024 Global Events Summit. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
